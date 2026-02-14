@@ -6,7 +6,7 @@
 
 This project focuses on cleaning, transforming, and analyzing a Meta Ads campaign dataset containing:
 
-- 238 rows (Ads)
+- 10000+ rows (Ads)
 - ~50 structured columns (after preprocessing)
 - Embedded JSON targeting specifications
 - Campaign, Ad Set, and Ad-level performance metrics
